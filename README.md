@@ -20,7 +20,7 @@
 
 ---
 
-## `>SANJAY M`
+## `>SANJAY`
 
 
 <div align="center">
