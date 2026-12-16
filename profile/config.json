@@ -1,0 +1,80 @@
+{
+  "username": "sanjay-m6",
+  "name": "Sanjay",
+  "role": "Full stack engineer building desktop apps and game tools",
+  "location": "Tamil Nadu, India",
+  "photo": {
+    "file": "avatar.png",
+    "crop": [93, 0, 220, 220],
+    "removePurple": true
+  },
+  "about": [
+    {
+      "message": "feat: build paper discovery in Infinity Researcher",
+      "date": "today"
+    },
+    {
+      "message": "learn: explore online tools for academic research",
+      "date": "this week"
+    },
+    {
+      "message": "release: ship Infinity Researcher v0.1.0",
+      "date": "Nov 2026"
+    },
+    { "message": "init: join GitHub as sanjay-m6", "date": "Nov 2025" }
+  ],
+  "stack": [
+    "TypeScript",
+    "Rust",
+    "Python",
+    "JavaScript",
+    "React",
+    "Tauri",
+    "Node.js",
+    "Vite",
+    "HTML5",
+    "CSS",
+    "SQLite",
+    "Git",
+    "GitHub",
+    "Unreal Engine",
+    "Blender",
+    "FFmpeg"
+  ],
+  "projects": [
+    {
+      "name": "Infinity-Researcher",
+      "link": "https://github.com/sanjay-m6/Infinity-Researcher",
+      "description": "Discover papers and organize academic research in a privacy-first desktop app.",
+      "language": "TypeScript",
+      "tags": ["Tauri", "Research", "Desktop"]
+    },
+    {
+      "name": "Easy-Copy",
+      "link": "https://github.com/sanjay-m6/Easy-Copy",
+      "description": "Run Windows file transfers without memorizing Robocopy flags.",
+      "language": "PowerShell",
+      "tags": ["Windows", "Robocopy"]
+    },
+    {
+      "name": "PALWORLD-SERVER-MANAGER",
+      "link": "https://github.com/sanjay-m6/PALWORLD-SERVER-MANAGER",
+      "description": "Manage a dedicated Palworld server from a lightweight desktop dashboard.",
+      "language": "TypeScript",
+      "tags": ["Rust", "Tauri", "Gaming"]
+    },
+    {
+      "name": "Vortex-ytdlp",
+      "link": "https://github.com/sanjay-m6/Vortex-ytdlp",
+      "description": "Download and convert media with a desktop interface for yt-dlp and FFmpeg.",
+      "language": "TypeScript",
+      "tags": ["Video", "FFmpeg", "Desktop"]
+    }
+  ],
+  "links": {
+    "Instagram": "https://www.instagram.com/itz_me._.infinity?fqnt=Y3Jjd3M4MHF1N2Ry",
+    "GitHub": "https://github.com/sanjay-m6",
+    "LinkedIn": "https://www.linkedin.com/in/sanjay-m-infinity/",
+    "Email": "mailto:sanjayofficial86s@gmail.com"
+  }
+}
